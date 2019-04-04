@@ -1,0 +1,1 @@
+![Макет](https://cdn1.savepice.ru/uploads/2019/4/5/0daf4adde235d252854bd6c62d0b2c11-full.png)
