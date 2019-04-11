@@ -1,1 +1,1 @@
-![Макет](https://cdn1.savepice.ru/uploads/2019/4/5/0daf4adde235d252854bd6c62d0b2c11-full.png)
+![Sketch](https://cdn1.savepice.ru/uploads/2019/4/11/789bb88952cb2e95f09c9e0aea711163-full.png)
